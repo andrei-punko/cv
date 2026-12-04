@@ -1,6 +1,6 @@
 ﻿# Андрей Пунько
 
-Опытный Java бэкенд-разработчик с 15+ лет опыта в создании веб- и распределенных приложений
+Бэкенд-разработчик с 15+ лет опыта в создании распределенных веб-приложений на Java
 
 - Основной стек технологий – это Java со стандартным набором фреймворков для бэкенд-разработки
 - Имеет опыт работы с Git и CI-инструментами
@@ -26,7 +26,9 @@
 - Белорусский государственный университет. Физический факультет. 5 лет обучения
   - Квалификация "Физик-исследователь"
   - Специализация "Физика твердого тела"
-- Английский - B1+ (Intermediate+)
+- Языки
+  - Английский - B2
+  - Русский - Родной
 
 ## Бизнес-домены
 
@@ -41,6 +43,7 @@
 
 - Java 6–21, также немного: Groovy, Kotlin, Go, Lua, C, Python, JavaScript
 - Spring (Core, Boot, Data, REST, AI), Jackson, MapStruct, Lombok, Akka, Quartz, Camel
+- Cursor, Ollama, LM Studio, Pi, OpenCode, Strata, локальные LLM
 - JPA, Hibernate, iBATIS, Liquibase, Flyway, SQL
 - JSP, Servlets, Struts, JSF
 - Oracle, PostgreSQL, H2, Redis, Tarantool
@@ -55,12 +58,10 @@
 - Принципы и практики разработки ПО, шаблоны проектирования (MVC, MVP, SOLID, DRY, KISS и т.д.)
 - IDEA, Postman, SoapUI, DBeaver, SQL Developer
 - Jira, Rally, ClickUp, Confluence, Swagger
-- Cursor, Ollama, LM Studio, Pi, OpenCode, Strata, локальные LLM
 
 ## Дополнительная информация
 
-- Местоположение: Минск, Беларусь
-- Часовой пояс: GMT+3
+- Местоположение: Минск, Беларусь, GMT+3
 - Интересы: [чтение](https://github.com/andrei-punko/books-reading-tracker), [программирование](https://github.com/andrei-punko), [бег, плавание, ходьба, беговые лыжи](https://connect.garmin.com/app/profile/754a6849-312d-4bcc-bda2-631f5ebe0477)
 - Не интересны проекты, связанные с Forex, казино или другой неэтичной активностью
 - Удаленный формат работы предпочтителен, но это можно обсудить

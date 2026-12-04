@@ -1,6 +1,6 @@
 # Andrei Punko
 
-Senior Java backend developer with 15+ years of experience building web and distributed applications
+Backend developer with 15+ years of experience building web and distributed applications with Java
 
 - Main technology stack is Java with a standard set of frameworks for backend development
 - Has hands-on experience with Git and CI tools
@@ -26,7 +26,9 @@ Senior Java backend developer with 15+ years of experience building web and dist
 - Belarusian State University. Faculty of Physics. 5 years of education
   - Qualification "Physicist-Researcher"
   - Specialization "Solid-state physics"
-- English - B1+ (Intermediate+)
+- Languages
+  - English - B2
+  - Russian - Native
 
 ## Business domains
 
@@ -41,6 +43,7 @@ Senior Java backend developer with 15+ years of experience building web and dist
 
 - Java 6-25 and a bit of: Groovy, Kotlin, Go, Lua, C, Python, JavaScript
 - Spring (Core, Boot, Data, REST, AI), Jackson, MapStruct, Lombok, Akka, Quartz, Camel
+- Cursor, Ollama, LM Studio, Pi, OpenCode, Strata, local LLMs
 - JPA, Hibernate, iBATIS, Liquibase, Flyway, SQL
 - JSP, Servlets, Struts, JSF
 - Oracle, PostgreSQL, H2, Redis, Tarantool
@@ -55,13 +58,11 @@ Senior Java backend developer with 15+ years of experience building web and dist
 - Software Development Principles and Concepts, Design Patterns (MVC, MVP, SOLID, DRY, KISS etc.)
 - IDEA, Postman, SoapUI, DBeaver, SQL Developer
 - Jira, Rally, ClickUp, Confluence, Swagger
-- Cursor, Ollama, LM Studio, Pi, OpenCode, Strata, local LLMs
 
 ## Additional information
 
-- Location: Minsk, Belarus
-- Timezone: GMT+3
-- Likes: [reading](https://github.com/andrei-punko/books-reading-tracker), [programming](https://github.com/andrei-punko), [running, swimming, walking, cross-country skiing](https://connect.garmin.com/app/profile/754a6849-312d-4bcc-bda2-631f5ebe0477)
+- Location: Minsk, Belarus, GMT+3
+- Hobbies: [reading](https://github.com/andrei-punko/books-reading-tracker), [programming](https://github.com/andrei-punko), [running, swimming, walking, cross-country skiing](https://connect.garmin.com/app/profile/754a6849-312d-4bcc-bda2-631f5ebe0477)
 - Not interested in projects related to Forex, casinos or other immoral activity
 - Remote work format is preferred, but this can be discussed
 
