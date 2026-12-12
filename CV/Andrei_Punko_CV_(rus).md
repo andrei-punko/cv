@@ -12,14 +12,14 @@
 
 ## Контакты
 
-- Telegram: [@andreipunko](https://t.me/andreipunko) (предпочтительно)
+- Telegram: [@andreipunko](https://t.me/andreipunko)
 - E-Mail: [andd3dfx@gmail.com](mailto:andd3dfx@gmail.com)
 
 ## Ссылки
 
-- GitHub: [andrei-punko](https://github.com/andrei-punko)
-- YouTube: [@andd3dfx](https://www.youtube.com/@andd3dfx)
-- Это резюме: [Andrei_Punko_CV_(rus).pdf](https://raw.githubusercontent.com/andrei-punko/cv/master/CV/pdf/Andrei_Punko_CV_(rus).pdf)
+- [GitHub](https://github.com/andrei-punko)
+- [YouTube](https://www.youtube.com/@andd3dfx)
+- [Это CV](https://raw.githubusercontent.com/andrei-punko/cv/master/CV/pdf/Andrei_Punko_CV_(rus).pdf)
 
 ## Образование
 

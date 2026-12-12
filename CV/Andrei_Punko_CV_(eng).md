@@ -12,14 +12,14 @@ Backend developer with 15+ years of experience building web and distributed appl
 
 ## Contacts
 
-- Telegram: [@andreipunko](https://t.me/andreipunko) (preferred)
+- Telegram: [@andreipunko](https://t.me/andreipunko)
 - E-Mail: [andd3dfx@gmail.com](mailto:andd3dfx@gmail.com)
 
 ## Links
 
-- GitHub: [andrei-punko](https://github.com/andrei-punko)
-- YouTube: [@andd3dfx](https://www.youtube.com/@andd3dfx)
-- This CV: [Andrei_Punko_CV_(eng).pdf](https://raw.githubusercontent.com/andrei-punko/cv/master/CV/pdf/Andrei_Punko_CV_(eng).pdf)
+- [GitHub](https://github.com/andrei-punko)
+- [YouTube](https://www.youtube.com/@andd3dfx)
+- [This CV](https://raw.githubusercontent.com/andrei-punko/cv/master/CV/pdf/Andrei_Punko_CV_(eng).pdf)
 
 ## Education
 
