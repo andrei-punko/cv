@@ -30,8 +30,9 @@ async function generatePDF(mdFile, pdfFile, cssFile) {
         throw new Error('mdToPdf не является функцией. Проверьте установку пакета md-to-pdf.');
     }
     
-    const mdPath = path.resolve(mdFile);
-    const cssPath = path.resolve(cssFile);
+    // Пути считаем относительно каталога скрипта, а не текущего каталога
+    const mdPath = path.resolve(__dirname, mdFile);
+    const cssPath = path.resolve(__dirname, cssFile);
     
     if (!fs.existsSync(mdPath)) {
         throw new Error(`Файл не найден: ${mdPath}`);
@@ -61,58 +62,49 @@ async function generatePDF(mdFile, pdfFile, cssFile) {
         }
     );
     
-    if (pdf) {
-        fs.writeFileSync(pdfFile, pdf.content);
-        return true;
+    if (!pdf || !pdf.content || pdf.content.length === 0) {
+        throw new Error(`md-to-pdf вернул пустой результат для файла ${mdFile}`);
     }
-    
-    return false;
+
+    // Пишем PDF только после успешной генерации, чтобы не потерять предыдущую версию
+    fs.writeFileSync(pdfFile, pdf.content);
+    return true;
 }
 
 // Основная функция
 async function main() {
     checkDependencies();
-    
+
     const pdfDir = path.join(__dirname, 'pdf');
-    
+
     // Создаем папку pdf, если её нет
-    if (!fs.existsSync(pdfDir)) {
-        fs.mkdirSync(pdfDir, { recursive: true });
+    fs.mkdirSync(pdfDir, { recursive: true });
+
+    const versions = [
+        { label: 'английской версии', md: 'Andrei_Punko_CV_(eng).md', pdf: 'Andrei_Punko_CV_(eng).pdf' },
+        { label: 'русской версии', md: 'Andrei_Punko_CV_(rus).md', pdf: 'Andrei_Punko_CV_(rus).pdf' }
+    ];
+
+    let failed = 0;
+
+    for (const version of versions) {
+        console.log(`Генерация PDF для ${version.label} CV...`);
+        try {
+            await generatePDF(version.md, path.join(pdfDir, version.pdf), 'style.css');
+            console.log(`✓ PDF для ${version.label} создан`);
+        } catch (error) {
+            failed++;
+            console.error(`Ошибка при создании PDF для ${version.label}: ${error.message}`);
+        }
     }
-    
-    // Удаляем старые PDF файлы
-    const pdfFiles = fs.readdirSync(pdfDir).filter(f => f.endsWith('.pdf'));
-    pdfFiles.forEach(file => {
-        fs.unlinkSync(path.join(pdfDir, file));
-        console.log(`Удален старый файл: ${file}`);
-    });
-    
-    // Генерируем PDF для английской версии
-    console.log('Генерация PDF для английской версии CV...');
-    try {
-        await generatePDF(
-            'Andrei_Punko_CV_(eng).md',
-            path.join(pdfDir, 'Andrei_Punko_CV_(eng).pdf'),
-            'style.css'
-        );
-        console.log('✓ Английская версия создана');
-    } catch (error) {
-        console.error(`Ошибка при создании английской версии: ${error.message}`);
+
+    if (failed > 0) {
+        // Ненулевой код выхода, чтобы CI и пользователь увидели ошибку
+        console.error(`\nГенерация PDF завершена с ошибками: ${failed} из ${versions.length}`);
+        process.exitCode = 1;
+        return;
     }
-    
-    // Генерируем PDF для русской версии
-    console.log('Генерация PDF для русской версии CV...');
-    try {
-        await generatePDF(
-            'Andrei_Punko_CV_(rus).md',
-            path.join(pdfDir, 'Andrei_Punko_CV_(rus).pdf'),
-            'style.css'
-        );
-        console.log('✓ Русская версия создана');
-    } catch (error) {
-        console.error(`Ошибка при создании русской версии: ${error.message}`);
-    }
-    
+
     console.log('\nГенерация PDF завершена!');
 }
 
