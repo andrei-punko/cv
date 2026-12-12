@@ -8,25 +8,42 @@ Thank you for considering my candidacy for this position, [which I find interest
 
 My name is Andrei Punko; I am in Minsk.
 
-I have been working with Java for more than 14 years; during that time I have taken part in about a dozen projects in domains such as:
+I have been working with Java for more than 15 years; during that time I have taken part in about a dozen projects in domains such as:
 Healthcare, FinTech, Entertainment, Blockchain, Document Management, and Travel.
 
-I have worked mainly in Java backend. Accordingly, my core stack used to be Java 6–8, CXF,
-SOAP services, relational databases,
-and later it was Java 8/11/15/17/21, REST services on Spring Boot with the related technologies of the Spring ecosystem:
-Spring Data, Spring Rest, Spring Integration, and so on.
+I have worked mainly in Java backend. At first it was Java 6–8, CXF,
+SOAP services over relational databases, and later - newer Java 11, 17, 21, 25, REST services on Spring Boot
+with the related technologies of the Spring ecosystem: Spring Data, Spring MVC, Spring Integration, and so on.
 
 I worked mainly with relational databases such as Oracle, PostgreSQL, and H2, but non-relational ones also came up,
 such as Redis and Tarantool.
 
 I cover code with a wide range of tests of different types, such as:
-
 - unit tests using JUnit and Mockito
 - integration tests using Testcontainers and Docker
 - functional tests in SoapUI and Spock
 - performance tests in Gatling, k6, and JMeter
 
+I able to use Unix command line in the scope of usual backend tasks
+
+I have hands-on experience with Git and CI tools
+
 ## Experience (recent projects)
+
+### Project in the `Healthcare` domain (medical insurance for an American startup)
+
+We were developing an application for medical insurance
+
+- Stack: Java 21/25, Spring Boot, Spring Data, Spring REST, PostgreSQL, Flyway, Lombok, MapStruct, Docker, LocalStack
+- Build: Maven
+- Testing was done using JUnit, Mockito, Testcontainers, Gatling
+- Task tracking was in JIRA; code was stored in Git with reviews via Bitbucket
+- The team was 12 developers
+- I made the migration of project from Spring Boot 2 to 3
+- I introduced LocalStack and performance tests, and optimized CI
+- I did code review and mentored colleagues
+- I developed a prototype for aggregation and analysis of public healthcare data (NPPES, FHIR):
+  Python 3 (pandas, numpy) for data processing, VM setup, and support during processing
 
 ### Project in the `FinTech` domain (public paid channel API of a Russian bank)
 
@@ -84,8 +101,7 @@ It was development as part of a large team for more than 5 years
 
 ## Summary
 
-To sum up, I see myself as an experienced Java backend developer with 14 years of experience in building web and distributed
-applications, who
+To sum up, I see myself as an experienced Java backend developer with 15+ years of experience in building web and distributed applications, who:
 
 - uses Java with the standard set of frameworks for backend development as the main technology stack
 - has experience with VCS and CI tools

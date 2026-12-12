@@ -12,7 +12,7 @@ Before arriving to a current project, I worked on:
 - Linline as an electronics engineer who participated in construction and tuning of electronics for cosmetology lasers
 - BMC as an electronics engineer and software developer who worked on prototyping of a device for diesel fuels testing
 - As a software engineer for the following companies:
-  - Epam Systems
+  - EPAM Systems
   - Godel Technologies
   - Artezio
   - iTechArt
@@ -24,7 +24,7 @@ Before arriving to a current project, I worked on:
   - FinTech
   - Entertainment
   - Blockchain
-  - Documentation
+  - Document Management
   - Travelling
 
 My hobbies in early years were reading, electronic device construction, programming and wood carving,

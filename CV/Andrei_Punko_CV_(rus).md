@@ -36,12 +36,12 @@
 - Финтех
 - Развлечения
 - Блокчейн
-- Документация
+- Документооборот
 - Путешествия
 
 ## Есть опыт работы с
 
-- Java 6–21, также немного: Groovy, Kotlin, Go, Lua, C, Python, JavaScript
+- Java 6–25, также немного: Groovy, Kotlin, Go, Lua, C, Python, JavaScript
 - Spring (Core, Boot, Data, REST, AI), Jackson, MapStruct, Lombok, Akka, Quartz, Camel
 - Cursor, Ollama, LM Studio, Pi, OpenCode, Strata, локальные LLM
 - JPA, Hibernate, iBATIS, Liquibase, Flyway, SQL

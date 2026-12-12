@@ -36,7 +36,7 @@ Backend developer with 15+ years of experience building web and distributed appl
 - FinTech
 - Entertainment
 - Blockchain
-- Documentation
+- Document Management
 - Travelling
 
 ## Has experience with
@@ -344,7 +344,7 @@ Tasks performed:
 
 #### 2016-Nov - 2017-Feb (3 months)
 
-- Position: Java Developer
+- Position: Senior Software Engineer
 - Customer: Extra Energy (British energy provider)
 - Project: Development of a statistics collector for smart electricity meters for a European energy supply provider
 - Team size (devs): 3
