@@ -62,7 +62,7 @@
 ## Дополнительная информация
 
 - Местоположение: Минск, Беларусь, GMT+3
-- Интересы: [чтение](https://github.com/andrei-punko/books-reading-tracker), [программирование](https://github.com/andrei-punko), [бег, плавание, ходьба, беговые лыжи](https://connect.garmin.com/app/profile/754a6849-312d-4bcc-bda2-631f5ebe0477)
+- Интересы: [чтение](https://github.com/andrei-punko/books-reading-tracker), [программирование](https://github.com/andrei-punko), бег, плавание, ходьба, беговые лыжи
 - Не интересны проекты, связанные с Forex, казино или другой неэтичной активностью
 - Удаленный формат работы предпочтителен, но это можно обсудить
 
